@@ -491,3 +491,41 @@ test('education has the required order and institution exposure in both language
     );
   }
 });
+
+test('article contents stay visible while scrolling on desktop', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  for (const index of ['/artigos/', '/en/articles/']) {
+    await page.goto(index);
+    const paths = await page
+      .locator('.article-list a[href]')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')!));
+    expect(paths.length).toBeGreaterThan(0);
+    for (const path of [...new Set(paths)]) {
+      await page.goto(path);
+      const sidebar = page.locator('.editorial-sidebar');
+      await expect(sidebar).toBeVisible();
+      await page.evaluate(() => window.scrollTo(0, 1000));
+      await expect.poll(async () => (await sidebar.boundingBox())?.y).toBe(24);
+      const lastLink = sidebar.locator('a').last();
+      await lastLink.click();
+      await expect(page.locator('.prose h2').last()).toBeInViewport();
+    }
+  }
+});
+
+test('DefectRisk article sources remain in one closing paragraph in both languages', async ({
+  page,
+}) => {
+  for (const prefix of ['/artigos/', '/en/articles/']) {
+    await page.goto(prefix + 'better-models-are-not-enough/');
+    const paragraph = page.locator('.prose > p').last();
+    await expect(paragraph.locator('a')).toHaveCount(5);
+    await expect(paragraph).toHaveText(
+      prefix === '/artigos/'
+        ? /As fontes desta análise são o artigo técnico original, o model card e o estudo de calibração e incerteza\./
+        : /This analysis draws on the original technical article, the model card, and the calibration and uncertainty study\./,
+    );
+  }
+});

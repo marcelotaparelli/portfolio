@@ -1,5 +1,22 @@
 # Implementation status
 
+## Article closing sources and sticky contents (2026-10-23)
+
+- Fixed the DefectRisk article’s final source paragraph in PT-BR and EN.
+  Kept its existing text and destinations together as inline links so MDX
+  no longer renders sources and punctuation as separate blocks.
+- Made the shared article sidebar sticky on layouts wider than 760px, with
+  a 24px top offset and internal scrolling when its contents exceed the
+  viewport height. Mobile retains the existing inline contents navigation.
+- Added E2E coverage for sticky navigation and section links across every
+  published article in both languages, plus the closing source paragraph.
+- Passed typecheck (zero errors/warnings, 31 hints in existing unit tests),
+  lint, formatting, 57 unit tests and 30 E2E tests. Preview and production
+  builds produced 44 pages each and passed artifact validation; release
+  validation passed. Left `dist/` holding the production build.
+- No dependencies changed. No push or publication performed; changes remain
+  subject to human review.
+
 ## Site experience aligned with downloadable CVs (2026-10-10)
 
 - Reviewed both downloadable PDFs and their HTML sources. Updated the shared
