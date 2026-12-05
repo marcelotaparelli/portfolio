@@ -3,7 +3,7 @@ import type { Locale } from '../i18n/routes';
 export const experience = [
   {
     company: 'Agência Catus',
-    start: '2026-10',
+    start: '2026-09',
     end: null,
     role: { 'pt-BR': 'Engenheiro de IA', en: 'AI Engineer' },
     summary: {
@@ -13,8 +13,19 @@ export const experience = [
     },
   },
   {
+    company: 'Agência Catus',
+    start: '2026-06',
+    end: '2026-08',
+    role: { 'pt-BR': 'Desenvolvedor Full Stack', en: 'Full Stack Developer' },
+    summary: {
+      'pt-BR':
+        'Desenvolvimento e manutenção de plataformas de e-commerce, sites WordPress e funcionalidades voltadas aos clientes.',
+      en: 'Developed and maintained e-commerce platforms, WordPress websites, and customer-facing features.',
+    },
+  },
+  {
     company: 'EVAG',
-    start: '2026-10',
+    start: '2025-10',
     end: null,
     role: {
       'pt-BR': 'Engenheiro de Software e IA',
@@ -27,20 +38,9 @@ export const experience = [
     },
   },
   {
-    company: 'Agência Catus',
-    start: '2026-06',
-    end: '2026-09',
-    role: { 'pt-BR': 'Desenvolvedor Full Stack', en: 'Full Stack Developer' },
-    summary: {
-      'pt-BR':
-        'Desenvolvimento e manutenção de plataformas de e-commerce, sites WordPress e funcionalidades voltadas aos clientes.',
-      en: 'Developed and maintained e-commerce platforms, WordPress websites, and customer-facing features.',
-    },
-  },
-  {
     company: 'EVAG',
     start: '2024-04',
-    end: '2026-09',
+    end: '2025-09',
     role: { 'pt-BR': 'Desenvolvedor', en: 'Developer' },
     summary: {
       'pt-BR':
@@ -50,7 +50,7 @@ export const experience = [
   },
   {
     company: 'EVAG',
-    start: '2023-04',
+    start: '2023-01',
     end: '2024-03',
     role: { 'pt-BR': 'Product Owner', en: 'Product Owner' },
     summary: {

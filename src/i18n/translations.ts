@@ -58,7 +58,7 @@ const pt = {
     eyebrow: '03 / EXPERIÊNCIA E COMPETÊNCIAS',
     title: 'Engenharia com\nvisão do todo.',
     description:
-      'Desenvolvendo software desde 2022, de projetos independentes e Product Owner à Engenharia de Software e IA: entrega de websites, sistemas em produção, orquestração de agentes e LLMs com salvaguardas. Desde outubro de 2026, atuo como Engenheiro de IA na Agência Catus e Engenheiro de Software e IA na EVAG.',
+      'Desenvolvendo software desde 2022, de projetos independentes e Product Owner à Engenharia de Software e IA: entrega de websites, sistemas em produção, orquestração de agentes e LLMs com salvaguardas. Atuo como Engenheiro de Software e IA na EVAG desde outubro de 2025 e como Engenheiro de IA na Agência Catus desde setembro de 2026.',
     link: 'Mais sobre minha trajetória',
     current: 'Presente',
   },
@@ -105,7 +105,7 @@ const pt = {
     body: 'Verificação, segurança e operação orientam o caminho à produção. Cerco componentes probabilísticos com contratos tipados, políticas determinísticas, testes, evals, fallbacks e aprovação humana. Observabilidade e medição orientam melhorias dentro dos limites de cada avaliação. Produto é a visão para decidir por que construir, para quem, qual valor importa e quais trade-offs aceitar.',
     journey: 'Uma trajetória de conexões',
     journeyText:
-      'Comecei em 2022 como desenvolvedor independente, construindo sites e aplicações sob medida com .NET. Na EVAG, atuei como Product Owner a partir de abril de 2023, conectando clientes, design e desenvolvimento na entrega de websites. Em abril de 2024, passei ao desenvolvimento de sistemas e automações, com funcionalidades e correções em produção. Na Agência Catus, atuei como Desenvolvedor Full Stack de junho a setembro de 2026, em e-commerce e WordPress. Desde outubro de 2026, exerço os cargos de Engenharia de IA na Catus, onde projetei o Engineering Cockpit para orquestrar agentes de código, e de Engenharia de Software e IA na EVAG, onde construí um assistente de suporte com harness de LLM, salvaguardas determinísticas e evals.',
+      'Comecei em 2022 como desenvolvedor independente, construindo sites e aplicações sob medida com .NET. Na EVAG, atuei como Product Owner a partir de janeiro de 2023, conectando clientes, design e desenvolvimento na entrega de websites. Em abril de 2024, passei ao desenvolvimento de sistemas e automações, com funcionalidades e correções em produção. Desde outubro de 2025, atuo em Engenharia de Software e IA na EVAG, onde construí um assistente de suporte com harness de LLM, salvaguardas determinísticas e evals. Na Agência Catus, atuei como Desenvolvedor Full Stack de junho a agosto de 2026, em e-commerce e WordPress, e desde setembro de 2026 sou Engenheiro de IA, tendo projetado o Engineering Cockpit para orquestrar agentes de código.',
     practice: 'Experiência profissional',
     capabilities: 'Competências em contexto',
     learning: 'Engenharia na prática',
@@ -196,7 +196,7 @@ const en: Translations = {
     eyebrow: '03 / EXPERIENCE & CAPABILITIES',
     title: 'Engineering with\nthe whole picture.',
     description:
-      'Building software since 2022, from independent projects and Product Owner to Software and AI Engineering: website delivery, production systems, and agent and LLM orchestration with safeguards. Since October 2026, I work as an AI Engineer at Agência Catus and a Software & AI Engineer at EVAG.',
+      'Building software since 2022, from independent projects and Product Owner to Software and AI Engineering: website delivery, production systems, and agent and LLM orchestration with safeguards. I have worked as a Software & AI Engineer at EVAG since October 2025 and as an AI Engineer at Agência Catus since September 2026.',
     link: 'More about my background',
     current: 'Present',
   },
@@ -242,7 +242,7 @@ const en: Translations = {
     body: 'Verification, security, and operability guide the path to production. I surround probabilistic components with typed contracts, deterministic policies, tests, evals, fallbacks, and human approval. Observability and measurement support improvements within the limits of each evaluation. Product is my lens for deciding why to build, who it serves, which value matters, and which trade-offs to accept.',
     journey: 'A path of connections',
     journeyText:
-      'I started in 2022 as an independent developer, building custom websites and applications with .NET. At EVAG, I worked as a Product Owner from April 2023, connecting clients, design, and development to deliver websites. In April 2024, I moved into systems development and automation, including features and production fixes. At Agência Catus, I worked as a Full Stack Developer from June to September 2026 on e-commerce and WordPress. Since October 2026, I hold AI Engineering and Software & AI Engineering roles at Catus and EVAG respectively: at Catus I designed Engineering Cockpit to orchestrate coding agents, and at EVAG I built a support assistant with an LLM harness, deterministic safeguards, and evals.',
+      'I started in 2022 as an independent developer, building custom websites and applications with .NET. At EVAG, I worked as a Product Owner from January 2023, connecting clients, design, and development to deliver websites. In April 2024, I moved into systems development and automation, including features and production fixes. Since October 2025, I have worked in Software & AI Engineering at EVAG, where I built a support assistant with an LLM harness, deterministic safeguards, and evals. At Agência Catus, I worked as a Full Stack Developer from June to August 2026 on e-commerce and WordPress, and since September 2026 I have been an AI Engineer there, designing Engineering Cockpit to orchestrate coding agents.',
     practice: 'Professional experience',
     capabilities: 'Capabilities in context',
     learning: 'Engineering in practice',

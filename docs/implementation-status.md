@@ -10,6 +10,11 @@
   title/description, hero technology list, experience (incl. independent
   .NET work 2022–2024, year-only dates), About copy, skills and education in
   PT/EN; E2E expectations updated to the new copy. Owner review pending.
+- Superseded by owner-supplied `Marcelo_Taparelli_CV-2.pdf` (same text;
+  role dates changed): Catus AI Engineer Sep 2026–present, Catus Full Stack
+  Jun–Aug 2026, EVAG Software & AI Engineer Oct 2025–present, EVAG Developer
+  Apr 2024–Sep 2025, EVAG Product Owner Jan 2023–Mar 2024. Site timeline,
+  PT/EN copy, both CVs/PDFs and the sync record updated accordingly.
 - Murmur: not in any Git branch or history. Live
   `https://marcelotaparelli.com.br/murmur/` (index.html, pagina.css,
   pagina.js; last-modified 2026-11-03) is a leftover folder
