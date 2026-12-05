@@ -1,5 +1,25 @@
 # Implementation status
 
+## Content aligned with the new CV; Murmur retirement prepared (2026-12-05)
+
+- Source: owner-supplied `Marcelo_Taparelli_CV.pdf` (local `materiais/`, not
+  committed). Updated both CVs (title, summary, experience with metrics,
+  Forge/OpsPilot/Ops Triage selection, skills, education incl. IBM AI
+  Engineering — Coursera, English C1), regenerated both one-page PDFs and
+  refreshed `cv/project-sync.json` (project MDX unchanged). Site: identity
+  title/description, hero technology list, experience (incl. independent
+  .NET work 2022–2024, year-only dates), About copy, skills and education in
+  PT/EN; E2E expectations updated to the new copy. Owner review pending.
+- Murmur: not in any Git branch or history. Live
+  `https://marcelotaparelli.com.br/murmur/` (index.html, pagina.css,
+  pagina.js; last-modified 2026-11-03) is a leftover folder
+  `public_html/murmur/` on Hostinger that the Git deploy does not delete.
+  `public/.htaccess` now answers `^murmur(/.*)?$` with 410 Gone (effective
+  after the next approved deploy). Definitive removal still requires the
+  owner to delete `public_html/murmur/` in the Hostinger File Manager.
+- The `draft preview` E2E test needs `bun run build:preview`; after a
+  production build it fails by design (noindex expected).
+
 ## Article closing sources and sticky contents (2026-10-23)
 
 - Fixed the DefectRisk article’s final source paragraph in PT-BR and EN.

@@ -14,7 +14,7 @@ const { locale, full = false } = Astro.props;
       <span class="timeline-dot" aria-hidden="true"></span>
       <p class="experience-period">{period(item.start, item.end, locale)}</p>
       <h3>
-        {item.company}
+        {typeof item.company === 'string' ? item.company : item.company[locale]}
         <span>{item.role[locale]}</span>
       </h3>
       {full && <p>{item.summary[locale]}</p>}

@@ -2,11 +2,11 @@ import type { Locale } from './routes';
 
 const pt = {
   identity: {
-    headline: 'Engenheiro de IA | Engenheiro de Software',
+    headline: 'Engenheiro de IA Aplicada | Sistemas Agênticos, RAG e Avaliação',
     supporting:
-      'Python, RAG, Agentes, Evals | TypeScript, Bun, Node.js | Foco em Produto',
+      'Python · TypeScript · Rust · FastAPI · LangGraph · pgvector · Tool Calling · Evals',
     description:
-      'Engenheiro de IA com base em Engenharia de Software e experiência em backend, APIs e produção. Pesquisa de IA, automação de processos e desenvolvimento agêntico com visão de produto.',
+      'Engenheiro de IA que desenvolve software desde 2022, com foco em SDLC agêntico, orquestração segura de ferramentas para LLMs, RAG e evals, combinando entrega de software, visão de produto e resultados operacionais mensuráveis.',
     pillars: 'Engenharia de IA · Engenharia de Software · Visão de Produto',
   },
   nav: {
@@ -43,7 +43,7 @@ const pt = {
     },
     intro:
       'Transformo problemas reais em sistemas de IA que chegam à produção, usando Engenharia de Software como base, Produto para definir o que importa e IA onde ela realmente gera valor.',
-    body: 'Python, RAG, agentes, LangGraph, OpenAI, PyTorch, Evals, FastAPI, PostgreSQL, pgvector, OpenTelemetry, TypeScript, Bun, Node.js, Docker, Terraform e AWS.',
+    body: 'Python, TypeScript, Rust, FastAPI, LangGraph, RAG, pgvector, tool calling, agentes, Evals, PostgreSQL, SQLite, OpenTelemetry, Bun, Node.js e Docker.',
     work: 'Ver projetos',
     contact: 'Vamos conversar',
     caption: 'Engenharia com perspectiva de produto.',
@@ -58,7 +58,7 @@ const pt = {
     eyebrow: '03 / EXPERIÊNCIA E COMPETÊNCIAS',
     title: 'Engenharia com\nvisão do todo.',
     description:
-      'De Product Owner à Engenharia de Software e IA: entrega de websites, sistemas em produção, automação de processos e desenvolvimento agêntico. Desde outubro de 2026, atuo como Engenheiro de IA na Agência Catus e Engenheiro de Software e IA na EVAG.',
+      'Desenvolvendo software desde 2022, de projetos independentes e Product Owner à Engenharia de Software e IA: entrega de websites, sistemas em produção, orquestração de agentes e LLMs com salvaguardas. Desde outubro de 2026, atuo como Engenheiro de IA na Agência Catus e Engenheiro de Software e IA na EVAG.',
     link: 'Mais sobre minha trajetória',
     current: 'Presente',
   },
@@ -101,16 +101,16 @@ const pt = {
     eyebrow: 'SOBRE',
     title: 'Engenharia de IA.\nBase em Software.\nVisão de Produto.',
     intro:
-      'Sou Marcelo Taparelli, Engenheiro de IA na Agência Catus e Engenheiro de Software e IA na EVAG. Trabalho com pesquisa de IA, automação de processos e desenvolvimento agêntico, com experiência em backend, APIs, sistemas em produção e produto. Parto do problema de negócio antes de escolher a tecnologia.',
+      'Sou Marcelo Taparelli, Engenheiro de IA na Agência Catus e Engenheiro de Software e IA na EVAG. Desenvolvo software desde 2022 e trabalho com SDLC agêntico, orquestração segura de ferramentas para LLMs, RAG e evals, combinando entrega de software, visão de produto e resultados operacionais mensuráveis. Parto do problema de negócio antes de escolher a tecnologia.',
     body: 'Verificação, segurança e operação orientam o caminho à produção. Cerco componentes probabilísticos com contratos tipados, políticas determinísticas, testes, evals, fallbacks e aprovação humana. Observabilidade e medição orientam melhorias dentro dos limites de cada avaliação. Produto é a visão para decidir por que construir, para quem, qual valor importa e quais trade-offs aceitar.',
     journey: 'Uma trajetória de conexões',
     journeyText:
-      'Na EVAG, comecei como Product Owner em abril de 2023, conectando clientes, design e desenvolvimento na entrega de websites. Em abril de 2024, passei ao desenvolvimento de sistemas e automações, com funcionalidades e correções em produção. Na Agência Catus, atuei como Desenvolvedor Full Stack de junho a setembro de 2026, em e-commerce e WordPress. Desde outubro de 2026, exerço os cargos de Engenharia de IA na Catus e de Engenharia de Software e IA na EVAG, pesquisando métodos com IA e desenvolvendo automações e sistemas.',
+      'Comecei em 2022 como desenvolvedor independente, construindo sites e aplicações sob medida com .NET. Na EVAG, atuei como Product Owner a partir de abril de 2023, conectando clientes, design e desenvolvimento na entrega de websites. Em abril de 2024, passei ao desenvolvimento de sistemas e automações, com funcionalidades e correções em produção. Na Agência Catus, atuei como Desenvolvedor Full Stack de junho a setembro de 2026, em e-commerce e WordPress. Desde outubro de 2026, exerço os cargos de Engenharia de IA na Catus, onde projetei o Engineering Cockpit para orquestrar agentes de código, e de Engenharia de Software e IA na EVAG, onde construí um assistente de suporte com harness de LLM, salvaguardas determinísticas e evals.',
     practice: 'Experiência profissional',
     capabilities: 'Competências em contexto',
     learning: 'Engenharia na prática',
     learningText:
-      'No OpsPilot AI, construí RAG e workflows com agentes em Python/FastAPI, pgvector, LangGraph e OpenAI, com aprovação humana e OpenTelemetry. No Ops Triage AI, combinei baseline determinístico, LLM local e política híbrida; avaliei Jev e adaptei Laya com PyTorch/CUDA em experimentos separados do runtime. No DefectRisk, trabalhei avaliação de ML sem contaminação por duplicatas, ranking de risco, calibração e incerteza. Na Resilient Transaction API, trabalhei idempotência, resiliência e operação observável com TypeScript/Bun, PostgreSQL e Redis, incluindo um laboratório AWS temporário, fora de produção.',
+      'No OpsPilot AI, construí RAG e workflows com agentes em Python/FastAPI, pgvector, LangGraph e OpenAI, com tool calling, aprovação humana e OpenTelemetry, comparando recuperação lexical, vetorial e híbrida com MRR e Recall@K. No Ops Triage AI, combinei baseline determinístico, LLM local e política híbrida; avaliei Jev e adaptei Laya com PyTorch/CUDA em experimentos separados do runtime. No DefectRisk, trabalhei avaliação de ML sem contaminação por duplicatas, ranking de risco, calibração e incerteza. Na Resilient Transaction API, trabalhei idempotência, resiliência e operação observável com TypeScript/Bun, PostgreSQL e Redis, incluindo um laboratório AWS temporário, fora de produção.',
     education: {
       heading: 'Formação',
       postgraduate: {
@@ -118,13 +118,12 @@ const pt = {
         detail: 'Em andamento · conclusão prevista: abril de 2027',
       },
       degree: {
-        title: 'Análise e Desenvolvimento de Sistemas',
+        title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
         detail: 'Concluído em 2026',
       },
       coursework: {
-        title: 'Engenharia de Software — Alura',
-        detail:
-          'Back-end\u00a0· APIs Node.js\u00a0· Autenticação\u00a0· Testes\u00a0· Segurança\u00a0· DevOps/CI/CD\u00a0· Cloud/AWS\u00a0· Desenvolvimento Seguro',
+        title: 'Programa IBM AI Engineering — Coursera',
+        detail: 'Cursos do programa',
       },
     },
   },
@@ -140,11 +139,11 @@ const pt = {
 type Translations = typeof pt;
 const en: Translations = {
   identity: {
-    headline: 'AI Engineer | Software Engineer',
+    headline: 'Applied AI Engineer | Agentic Systems, RAG & Evaluation',
     supporting:
-      'Python, RAG, Agents, Evals | TypeScript, Bun, Node.js | Product-minded',
+      'Python · TypeScript · Rust · FastAPI · LangGraph · pgvector · Tool Calling · Evals',
     description:
-      'AI Engineer with a Software Engineering foundation and experience in backend, APIs, and production. AI research, process automation, and agentic development with a product perspective.',
+      'AI Engineer building software since 2022, focused on agentic SDLC, secure LLM tool orchestration, RAG, and evals, combining software delivery, product judgment, and measurable operational results.',
     pillars: 'AI Engineering · Software Engineering · Product lens',
   },
   nav: {
@@ -182,7 +181,7 @@ const en: Translations = {
     },
     intro:
       'I turn real problems into AI systems that reach production, using Software Engineering as the foundation, Product to define what matters, and AI where it truly delivers value.',
-    body: 'Python, RAG, agents, LangGraph, OpenAI, PyTorch, Evals, FastAPI, PostgreSQL, pgvector, OpenTelemetry, TypeScript, Bun, Node.js, Docker, Terraform, and AWS.',
+    body: 'Python, TypeScript, Rust, FastAPI, LangGraph, RAG, pgvector, tool calling, agents, Evals, PostgreSQL, SQLite, OpenTelemetry, Bun, Node.js, and Docker.',
     work: 'View projects',
     contact: 'Let’s talk',
     caption: 'Engineering with a product perspective.',
@@ -197,7 +196,7 @@ const en: Translations = {
     eyebrow: '03 / EXPERIENCE & CAPABILITIES',
     title: 'Engineering with\nthe whole picture.',
     description:
-      'From Product Owner to Software and AI Engineering: website delivery, production systems, process automation, and agentic development. Since October 2026, I work as an AI Engineer at Agência Catus and a Software & AI Engineer at EVAG.',
+      'Building software since 2022, from independent projects and Product Owner to Software and AI Engineering: website delivery, production systems, and agent and LLM orchestration with safeguards. Since October 2026, I work as an AI Engineer at Agência Catus and a Software & AI Engineer at EVAG.',
     link: 'More about my background',
     current: 'Present',
   },
@@ -239,16 +238,16 @@ const en: Translations = {
     eyebrow: 'ABOUT',
     title: 'AI Engineering.\nSoftware foundation.\nProduct lens.',
     intro:
-      'I’m Marcelo Taparelli, an AI Engineer at Agência Catus and a Software & AI Engineer at EVAG. I work on AI research, process automation, and agentic development, with experience in backend, APIs, production systems, and product. I start with the business problem before choosing the technology.',
+      'I’m Marcelo Taparelli, an AI Engineer at Agência Catus and a Software & AI Engineer at EVAG. I have been building software since 2022 and work on agentic SDLC, secure LLM tool orchestration, RAG, and evals, combining software delivery, product judgment, and measurable operational results. I start with the business problem before choosing the technology.',
     body: 'Verification, security, and operability guide the path to production. I surround probabilistic components with typed contracts, deterministic policies, tests, evals, fallbacks, and human approval. Observability and measurement support improvements within the limits of each evaluation. Product is my lens for deciding why to build, who it serves, which value matters, and which trade-offs to accept.',
     journey: 'A path of connections',
     journeyText:
-      'At EVAG, I started as a Product Owner in April 2023, connecting clients, design, and development to deliver websites. In April 2024, I moved into systems development and automation, including features and production fixes. At Agência Catus, I worked as a Full Stack Developer from June to September 2026 on e-commerce and WordPress. Since October 2026, I hold AI Engineering and Software & AI Engineering roles at Catus and EVAG respectively, researching AI-assisted methods and developing automation and systems.',
+      'I started in 2022 as an independent developer, building custom websites and applications with .NET. At EVAG, I worked as a Product Owner from April 2023, connecting clients, design, and development to deliver websites. In April 2024, I moved into systems development and automation, including features and production fixes. At Agência Catus, I worked as a Full Stack Developer from June to September 2026 on e-commerce and WordPress. Since October 2026, I hold AI Engineering and Software & AI Engineering roles at Catus and EVAG respectively: at Catus I designed Engineering Cockpit to orchestrate coding agents, and at EVAG I built a support assistant with an LLM harness, deterministic safeguards, and evals.',
     practice: 'Professional experience',
     capabilities: 'Capabilities in context',
     learning: 'Engineering in practice',
     learningText:
-      'In OpsPilot AI, I built RAG and agentic workflows with Python/FastAPI, pgvector, LangGraph, and OpenAI, with human approval and OpenTelemetry. In Ops Triage AI, I combined a deterministic baseline, a local LLM, and a hybrid policy; I evaluated Jev and adapted Laya with PyTorch/CUDA in experiments separate from the runtime. In DefectRisk, I worked on leakage-safe ML evaluation, risk ranking, calibration, and uncertainty. In Resilient Transaction API, I worked on idempotency, resilience, and observable operations with TypeScript/Bun, PostgreSQL, and Redis, including a temporary non-production AWS lab.',
+      'In OpsPilot AI, I built RAG and agentic workflows with Python/FastAPI, pgvector, LangGraph, and OpenAI, with tool calling, human approval, and OpenTelemetry, comparing lexical, vector, and hybrid retrieval with MRR and Recall@K. In Ops Triage AI, I combined a deterministic baseline, a local LLM, and a hybrid policy; I evaluated Jev and adapted Laya with PyTorch/CUDA in experiments separate from the runtime. In DefectRisk, I worked on leakage-safe ML evaluation, risk ranking, calibration, and uncertainty. In Resilient Transaction API, I worked on idempotency, resilience, and observable operations with TypeScript/Bun, PostgreSQL, and Redis, including a temporary non-production AWS lab.',
     education: {
       heading: 'Education',
       postgraduate: {
@@ -256,13 +255,12 @@ const en: Translations = {
         detail: 'In progress · expected completion: April 2027',
       },
       degree: {
-        title: 'Systems Analysis and Development',
+        title: 'Technologist in Systems Analysis and Development',
         detail: 'Completed in 2026',
       },
       coursework: {
-        title: 'Software Engineering — Alura',
-        detail:
-          'Back-end\u00a0· Node.js APIs\u00a0· Authentication\u00a0· Testing\u00a0· Security\u00a0· DevOps/CI/CD\u00a0· Cloud/AWS\u00a0· Secure Development',
+        title: 'IBM AI Engineering program — Coursera',
+        detail: 'Program coursework',
       },
     },
   },

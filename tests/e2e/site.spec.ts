@@ -335,8 +335,18 @@ test('AI and software positioning, metadata and project priority agree in both l
   page,
 }) => {
   for (const [home, about, projects, headline] of [
-    ['/', '/sobre/', '/projetos/', 'Engenheiro de IA | Engenheiro de Software'],
-    ['/en/', '/en/about/', '/en/projects/', 'AI Engineer | Software Engineer'],
+    [
+      '/',
+      '/sobre/',
+      '/projetos/',
+      'Engenheiro de IA Aplicada | Sistemas Agênticos, RAG e Avaliação',
+    ],
+    [
+      '/en/',
+      '/en/about/',
+      '/en/projects/',
+      'Applied AI Engineer | Agentic Systems, RAG & Evaluation',
+    ],
   ]) {
     for (const path of [home!, about!]) {
       await page.goto(path);
@@ -379,11 +389,11 @@ test('AI and software positioning, metadata and project priority agree in both l
           path === '/'
             ? [
                 'Transformo problemas reais em sistemas de IA que chegam à produção, usando Engenharia de Software como base, Produto para definir o que importa e IA onde ela realmente gera valor.',
-                'Python, RAG, agentes, LangGraph, OpenAI, PyTorch, Evals, FastAPI, PostgreSQL, pgvector, OpenTelemetry, TypeScript, Bun, Node.js, Docker, Terraform e AWS.',
+                'Python, TypeScript, Rust, FastAPI, LangGraph, RAG, pgvector, tool calling, agentes, Evals, PostgreSQL, SQLite, OpenTelemetry, Bun, Node.js e Docker.',
               ]
             : [
                 'I turn real problems into AI systems that reach production, using Software Engineering as the foundation, Product to define what matters, and AI where it truly delivers value.',
-                'Python, RAG, agents, LangGraph, OpenAI, PyTorch, Evals, FastAPI, PostgreSQL, pgvector, OpenTelemetry, TypeScript, Bun, Node.js, Docker, Terraform, and AWS.',
+                'Python, TypeScript, Rust, FastAPI, LangGraph, RAG, pgvector, tool calling, agents, Evals, PostgreSQL, SQLite, OpenTelemetry, Bun, Node.js, and Docker.',
               ],
         );
         await expect(page.locator('.hero-bottom')).toContainText(
@@ -430,10 +440,9 @@ test('education has the required order and institution exposure in both language
       postgraduate: 'Pós-graduação em Engenharia de IA',
       siteDate: 'abril de 2027',
       cvDate: '04/2027',
-      degree: 'Análise e Desenvolvimento de Sistemas',
-      coursework: 'Engenharia de Software — Alura',
-      courseworkDetail:
-        'Back-end · APIs Node.js · Autenticação · Testes · Segurança · DevOps/CI/CD · Cloud/AWS · Desenvolvimento Seguro',
+      degree: 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
+      coursework: 'Programa IBM AI Engineering — Coursera',
+      courseworkDetail: 'Cursos do programa',
       languages: 'Idiomas',
       native: 'Português — nativo',
       advanced: 'Inglês — avançado',
@@ -445,10 +454,9 @@ test('education has the required order and institution exposure in both language
       postgraduate: 'Postgraduate Program in AI Engineering',
       siteDate: 'April 2027',
       cvDate: 'Apr 2027',
-      degree: 'Systems Analysis and Development',
-      coursework: 'Software Engineering — Alura',
-      courseworkDetail:
-        'Back-end · Node.js APIs · Authentication · Testing · Security · DevOps/CI/CD · Cloud/AWS · Secure Development',
+      degree: 'Technologist in Systems Analysis and Development',
+      coursework: 'IBM AI Engineering program — Coursera',
+      courseworkDetail: 'Program coursework',
       languages: 'Languages',
       native: 'Portuguese — native',
       advanced: 'English — advanced',
