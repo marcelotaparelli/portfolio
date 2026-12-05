@@ -17,8 +17,20 @@
   `public/.htaccess` now answers `^murmur(/.*)?$` with 410 Gone (effective
   after the next approved deploy). Definitive removal still requires the
   owner to delete `public_html/murmur/` in the Hostinger File Manager.
-- The `draft preview` E2E test needs `bun run build:preview`; after a
-  production build it fails by design (noindex expected).
+- Murmur 410 rule verified locally on Apache 2.4.71 (mod_rewrite,
+  `AllowOverride All`) with the production `dist` plus a simulated
+  `murmur/` folder: `/murmur`, `/murmur/`, its files and `/MURMUR/` → 410;
+  all site pages, PDFs, OG images, sitemap, robots, directory redirects,
+  404s (including `/murmurio/`) and security headers unchanged. The live host
+  (Hostinger, `server: hcdn` CDN in front of an `.htaccess`-compatible
+  server) must still be confirmed to return 410 after the approved deploy.
+- OG images regenerated with the new CV title (`scripts/generate-og.ts`
+  headline; supporting line from `identity.supporting`); same palette,
+  fonts and decoration.
+- E2E runs on `bun run build:preview` (the draft-preview test expects
+  noindex); the production build is validated separately. Visual checks in the
+  test VM needed Arial (`local('Arial')` in the `Inter fallback` face):
+  installed there via `ttf-mscorefonts-installer`; project fonts unchanged.
 
 ## Article closing sources and sticky contents (2026-10-23)
 
