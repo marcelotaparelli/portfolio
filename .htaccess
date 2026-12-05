@@ -5,6 +5,8 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Retired standalone page left in public_html/murmur/ outside Git: 410 Gone.
+  RewriteRule ^murmur(/.*)?$ - [G,NC,L]
   # Only canonicalize actual directories; leave absent URLs as 404.
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
